@@ -8,7 +8,7 @@
 #    install -Dm644 "$src" \
 #      $out/lib/firmware/intel/ish/ish_lnlm.bin
 #  '' else null;
-in
+#in
 
 {
   imports = [
@@ -39,7 +39,7 @@ in
 
 #  hardware.firmware = lib.optional hasLocalIshFirmware ish-fw;
 hardware.firmware = [
-    (pkgs.callPackage ./packages/intel-ish-firmware.nix {})
+    (pkgs.callPackage ../../home/modules/intel-ish-firmware.nix {})
   ];
 swapDevices = [
     {

@@ -156,6 +156,11 @@ programs.fuse.userAllowOther = true;
     users.mdusome = {
       imports = [ ./home/mdusome.nix ];
     };
+    sharedModules = [
+      {
+        home.enableNixpkgsReleaseCheck = false;
+      }
+    ];
   };
 }
 

@@ -7,7 +7,7 @@ pkgs.stdenvNoCC.mkDerivation {
 
   src = pkgs.fetchurl {
     url = "https://download.lenovo.com/consumer/mobiles/zzyo037fue80ujh0.exe";
-    hash = "sha256-cb3DPBwcfuA7n7vG0jRb1cLKXWAcacgWLU8bYnHBxJ4=";
+   hash = "sha256-y90DzBwe4+B7m8Bs40W21cLKXWAWnAJlLRTxtifBBJ4=";
   };
 
   nativeBuildInputs = [

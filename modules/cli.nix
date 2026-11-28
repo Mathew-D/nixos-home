@@ -1,9 +1,21 @@
 { pkgs, inputs, ... }:
 
 let
-  unstable = inputs.nixpkgs-unstable.legacyPackages.${pkgs.stdenv.hostPlatform.system};
+  rust-bin = inputs.rust-overlay.lib.mkRustBin { } pkgs;
+  rustToolchain = rust-bin.fromRustupToolchain {
+    channel = "stable";
+    components = [
+      "rustfmt"
+      "clippy"
+      "rust-analyzer"
+      "rust-src"
+    ];
+    targets = [
+      "x86_64-unknown-linux-gnu"
+      "wasm32-unknown-unknown"
+    ];
+  };
 in
-
 {
   environment.systemPackages = with pkgs; [
     # Core
@@ -129,7 +141,8 @@ in
     libxkbcommon
     libXxf86vm
     gcc
-    rustup
+    rustToolchain
+    inputs.nh.packages.${pkgs.stdenv.hostPlatform.system}.default
   ];
 
   services.ananicy = {

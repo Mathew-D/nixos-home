@@ -181,101 +181,6 @@ min_workspaces = 1;
       default_workspace = 7;
     }
   ];
-
-  baseKeybinds = {
-    "XF86AudioRaiseVolume" = { action = "spawn:noctalia msg volume-up 1"; };
-    "XF86AudioLowerVolume" = { action = "spawn:noctalia msg volume-down 1"; };
-    "XF86AudioMute" = { action = "spawn:noctalia msg volume-mute"; };
-    "XF86AudioMicMute" = { action = "spawn:noctalia msg mic-mute"; };
-    "Mod+grave" = { action = "spawn:noctalia msg mic-mute"; };
-    "XF86AudioMedia" = { action = "spawn:playerctl play-pause"; };
-    "XF86AudioPlay" = { action = "spawn:playerctl play-pause"; };
-    "XF86AudioPrev" = { action = "spawn:playerctl previous"; };
-    "XF86AudioNext" = { action = "spawn:playerctl next"; };
-    "Mod+T" = { action = "spawn:foot"; };
-    "Mod+Return" = {
-      action = "spawn:foot";
-      repeat = false;
-    };
-    "Mod+E" = { action = "spawn:luciole"; };
-    "Mod+C" = { action = "spawn:code"; };
-    "Mod+B" = { action = "spawn:firefox"; };
-    "Print" = { action = "spawn:noctalia msg screenshot-region"; };
-    "Ctrl+Print" = { action = "spawn:noctalia msg screenshot-fullscreen"; };
-    "Alt+Print" = { action = "spawn:noctalia msg screenshot-region"; };
-    "Mod+Escape" = { action = "spawn:noctalia msg panel-toggle session"; };
-    "Mod+W" = { action = "spawn:noctalia msg panel-toggle wallpaper"; };
-    "Mod+D" = { action = "spawn:noctalia msg panel-toggle launcher"; };
-    "Mod+Z" = { action = "spawn:noctalia msg panel-toggle launcher /emo"; };
-    "Mod+V" = { action = "spawn:noctalia msg panel-toggle clipboard"; };
-    "Mod+X" = { action = "spawn:noctalia msg bar-toggle"; };
-    "Mod+Shift+W" = { action = "spawn:noctalia msg desktop-widgets-toggle-edit"; };
-    "Mod+Shift+T" = { action = "spawn:noctalia msg panel-toggle test"; };
-    "Mod+Shift+E" = { action = "session-quit:skip-confirmation"; };
-    "Mod+Q" = {
-      action = "window-close";
-      repeat = false;
-    };
-    "Mod+Space" = { action = "window-toggle-floating"; };
-    "Mod+Slash" = { action = "window-consume-left"; };
-    "Mod+MouseMiddle" = {
-      action = "overview-toggle";
-      repeat = false;
-    };
-    "Mod+O" = {
-      action = "overview-toggle";
-      repeat = false;
-    };
-    "Mod+R" = { action = "window-cycle-primary-extent"; };
-    "Mod+A" = { action = "window-set-primary-extent:0.333"; };
-    "Mod+S" = { action = "window-set-primary-extent:0.5"; };
-    "Mod+F" = { action = "window-set-primary-extent:1.0"; };
-    "Mod+Left" = { action = "window-focus-left"; };
-    "Mod+Down" = { action = "window-focus-down"; };
-    "Mod+Up" = { action = "window-focus-up"; };
-    "Mod+Right" = { action = "window-focus-right"; };
-    "Mod+H" = { action = "window-focus-left"; };
-    "Mod+J" = { action = "window-focus-down"; };
-    "Mod+K" = { action = "window-focus-up"; };
-    "Mod+L" = { action = "window-focus-right"; };
-    "Mod+Shift+Left" = { action = "column-move-left"; };
-    "Mod+Shift+Down" = { action = "window-move-down"; };
-    "Mod+Shift+Up" = { action = "window-move-up"; };
-    "Mod+Shift+Right" = { action = "column-move-right"; };
-    "Mod+U" = { action = "workspace-previous"; };
-    "Mod+I" = { action = "workspace-next"; };
-    "Mod+Ctrl+Left" = { action = "output-focus-left"; };
-    "Mod+Ctrl+Down" = { action = "output-focus-down"; };
-    "Mod+Ctrl+Up" = { action = "output-focus-up"; };
-    "Mod+Ctrl+Right" = { action = "output-focus-right"; };
-    "Mod+Ctrl+H" = { action = "output-focus-left"; };
-    "Mod+Ctrl+J" = { action = "output-focus-down"; };
-    "Mod+Ctrl+K" = { action = "output-focus-up"; };
-    "Mod+Ctrl+L" = { action = "output-focus-right"; };
- "Mod+1" = { action = "workspace-switch:1"; };
-"Mod+2" = { action = "workspace-switch:2"; };
-"Mod+3" = { action = "workspace-switch:3"; };
-"Mod+4" = { action = "workspace-switch:4"; };
-"Mod+5" = { action = "workspace-switch:5"; };
-"Mod+6" = { action = "workspace-switch:6"; };
-"Mod+7" = { action = "workspace-switch:7"; };
-"Mod+8" = { action = "workspace-switch:8"; };
-"Mod+9" = { action = "workspace-switch:9"; };
-
-"Mod+Shift+1" = { action = "window-move-to-workspace:1"; };
-"Mod+Shift+2" = { action = "window-move-to-workspace:2"; };
-"Mod+Shift+3" = { action = "window-move-to-workspace:3"; };
-"Mod+Shift+4" = { action = "window-move-to-workspace:4"; };
-"Mod+Shift+5" = { action = "window-move-to-workspace:5"; };
-"Mod+Shift+6" = { action = "window-move-to-workspace:6"; };
-"Mod+Shift+7" = { action = "window-move-to-workspace:7"; };
-"Mod+Shift+8" = { action = "window-move-to-workspace:8"; };
-"Mod+Shift+9" = { action = "window-move-to-workspace:9"; };
-    "Mod+WheelUp" = { action = "window-focus-left"; };
-    "Mod+WheelDown" = { action = "window-focus-right"; };
-    "Mod+Shift+WheelUp" = { action = "column-move-left"; };
-    "Mod+Shift+WheelDown" = { action = "column-move-right"; };
-  } // profile.brightnessKeybinds;
 in
 {
   imports = [ inputs.umbriel.homeModules.default ];
@@ -364,6 +269,9 @@ in
           follows_mouse_max_scroll = 0.0;
         };
         touch = {
+          map_to_output = "eDP-1";
+        };
+        tablet = {
           map_to_output = "eDP-1";
         };
       };

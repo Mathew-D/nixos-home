@@ -1,9 +1,5 @@
 { config, lib, pkgs, inputs, ... }:
 
-let
-  unstable = inputs.nixpkgs-unstable.legacyPackages.${pkgs.stdenv.hostPlatform.system};
-in
-
 {
   imports = [ inputs.artcraft.nixosModules.default ];
 
@@ -90,10 +86,10 @@ in
 inputs.luciole.packages.${pkgs.stdenv.hostPlatform.system}.default
 
 
-  (pkgs.writeShellScriptBin "processing" ''
-    export _JAVA_OPTIONS="--add-opens=java.desktop/sun.awt.X11=ALL-UNNAMED --add-opens=java.desktop/java.awt=ALL-UNNAMED"
-    exec ${pkgs.processing}/bin/processing "$@"
-  '')
+  # (pkgs.writeShellScriptBin "processing" ''
+  #   export _JAVA_OPTIONS="--add-opens=java.desktop/sun.awt.X11=ALL-UNNAMED --add-opens=java.desktop/java.awt=ALL-UNNAMED"
+  #   exec ${pkgs.processing}/bin/processing "$@"
+  # '')
 ];
 #programs.noctalia.enable = true;
 

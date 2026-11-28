@@ -14,7 +14,6 @@
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
-    nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixos-unstable";
     chaotic.url = "github:chaotic-cx/nyx/nyxpkgs-unstable";
     home-manager = {
       url = "github:nix-community/home-manager";
@@ -69,14 +68,25 @@
   luciole = {
     url = "github:noctalia-dev/luciole/cachix";
   };
+
+  rust-overlay = {
+    url = "github:oxalica/rust-overlay";
+    inputs.nixpkgs.follows = "nixpkgs";
   };
 
-outputs = { self, nixpkgs, chaotic, ... }@inputs:
+  nh = {
+    url = "github:nix-community/nh";
+    inputs.nixpkgs.follows = "nixpkgs";
+  };
+  };
+
+outputs = { self, nixpkgs, chaotic, rust-overlay, ... }@inputs:
   let
     system = "x86_64-linux";
     pkgs = import nixpkgs {
       inherit system;
       config.allowUnfree = true;
+      overlays = [ (import rust-overlay) ];
     };
 
     runtimeLibs = with pkgs; [
