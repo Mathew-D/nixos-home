@@ -399,11 +399,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797197125,
-        "narHash": "sha256-LKezDXWYzS/F6vNIPPjs3c2GSfokhTFkTuf3ayND6zI=",
+        "lastModified": 1797199374,
+        "narHash": "sha256-RGcuQE8SQxBkrsMGGyWEFDJV6OLsU0fhsfLysGRjAQs=",
         "owner": "Mathew-D",
         "repo": "pcloud-rust",
-        "rev": "b152ca1a950b7d6b4dbc2db30a0b85d01c8d7a9c",
+        "rev": "8387226b949fd7dd5ac82290f19edd495837a960",
         "type": "github"
       },
       "original": {

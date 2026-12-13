@@ -98,6 +98,8 @@ inputs.luciole.packages.${pkgs.stdenv.hostPlatform.system}.default
   #Gaming
   programs = {
     firefox.enable = true;
+    fuse.enable = true;
+    fuse.userAllowOther = true;
     steam = {
       enable = true;
       # gamescopeSession.enable = true;
