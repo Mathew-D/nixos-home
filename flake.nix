@@ -45,6 +45,11 @@
     inputs.nixpkgs.follows = "nixpkgs";
   };
 
+  pcloud-rust = {
+    url = "github:Mathew-D/pcloud-rust";
+    inputs.nixpkgs.follows = "nixpkgs";
+  };
+
   umbriel = {
     url = "github:noctalia-dev/umbriel/cachix";
   };

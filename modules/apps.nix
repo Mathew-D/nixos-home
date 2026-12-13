@@ -5,10 +5,11 @@
 
   nixpkgs.overlays = [ inputs.ts3-noweb.overlays.default ];
   fonts.fontDir.enable = true;
-  #systemd.tmpfiles.rules = [
-  #  "d /usr/share 0755 root root -"
-  #  "L+ /usr/share/fonts - - - - /run/current-system/sw/share/X11/fonts"
-  #];
+
+  programs.artcraft = {
+    enable = true;
+    apps = [ "wordcraft" "pdfcraft" ];
+  };
 
  environment.systemPackages = [
   pkgs._1password-gui
