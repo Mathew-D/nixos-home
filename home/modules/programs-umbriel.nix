@@ -151,6 +151,10 @@ min_workspaces = 1;
       default_output = profile.mediaOutput;
     }
     {
+      match.app_id = "^com.mitchellh.ghostty$";
+      opacity = 0.9;
+    }
+    {
       match.app_id = "^dev\\.noctalia\\.Noctalia\\.Settings$";
       default_floating = true;
       default_floating_size_px = { width = 1080; height = 920; };
