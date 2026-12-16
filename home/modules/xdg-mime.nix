@@ -8,10 +8,10 @@
       "x-scheme-handler/mid" = [ "userapp-Thunderbird-DJ0RQ2.desktop" ];
       "image/jpeg" = [ "org.gnome.Loupe.desktop" ];
       "video/mp4" = [ "io.github.celluloid_player.Celluloid.desktop" ];
-      "video/quicktime" = [ "mpc-qt.desktop" ];
-      "video/x-ms-wmv" = [ "mpc-qt.desktop" ];
-      "video/x-flv" = [ "mpc-qt.desktop" ];
-      "video/vnd.avi" = [ "mpc-qt.desktop" ];
+      "video/quicktime" = [ "io.github.celluloid_player.Celluloid.desktop" ];
+      "video/x-ms-wmv" = [ "io.github.celluloid_player.Celluloid.desktop" ];
+      "video/x-flv" = [ "io.github.celluloid_player.Celluloid.desktop" ];
+      "video/vnd.avi" = [ "io.github.celluloid_player.Celluloid.desktop" ];
       "inode/directory" = [ "dev.noctalia.luciole.desktop" ];
       "inode/mount-point" = [ "dev.noctalia.luciole.desktop" ];
       "x-scheme-handler/file" = [ "dev.noctalia.luciole.desktop" ];
@@ -21,7 +21,7 @@
       "image/png" = [ "org.gnome.Loupe.desktop" ];
       "application/x-zerosize" = [ "libreoffice-writer.desktop" ];
       "audio/mpeg" = [ "mpc-qt.desktop" ];
-      "video/x-matroska" = [ "mpc-qt.desktop" ];
+      "video/x-matroska" = [ "io.github.celluloid_player.Celluloid.desktop" ];
       "application/pdf" = [ "masterpdfeditor4.desktop" "firefox.desktop" "chromium.desktop" ];
       "application/vnd.openxmlformats-officedocument.wordprocessingml.document" = [ "libreoffice-writer.desktop" ];
       "audio/mp4" = [ "mpc-qt.desktop" ];
@@ -41,6 +41,7 @@
       "application/xhtml+xml" = [ "firefox.desktop" ];
       "application/x-extension-xhtml" = [ "firefox.desktop" ];
       "application/x-extension-xht" = [ "firefox.desktop" ];
+      "video/webm" = [ "io.github.celluloid_player.Celluloid.desktop" ];
     };
 
     associations.added = {
@@ -50,24 +51,24 @@
       "x-scheme-handler/mailto" = [ "userapp-Thunderbird-DJ0RQ2.desktop" ];
       "x-scheme-handler/mid" = [ "userapp-Thunderbird-DJ0RQ2.desktop" ];
       "image/jpeg" = [ "org.gnome.eog.desktop" "org.gnome.Loupe.desktop" ];
-      "video/mp4" = [ "mpc-qt.desktop" "vlc.desktop" "io.github.celluloid_player.Celluloid.desktop" "mpv.desktop" "kokovp.desktop" ];
-      "video/quicktime" = [ "mpc-qt.desktop" ];
-      "video/x-ms-wmv" = [ "mpc-qt.desktop" ];
-      "video/x-flv" = [ "mpc-qt.desktop" ];
-      "video/vnd.avi" = [ "mpc-qt.desktop" ];
+      "video/mp4" = [ "io.github.celluloid_player.Celluloid.desktop" "mpc-qt.desktop" "vlc.desktop" "mpv.desktop" "kokovp.desktop" ];
+      "video/quicktime" = [ "io.github.celluloid_player.Celluloid.desktop" "mpc-qt.desktop" ];
+      "video/x-ms-wmv" = [ "io.github.celluloid_player.Celluloid.desktop" "mpc-qt.desktop" ];
+      "video/x-flv" = [ "io.github.celluloid_player.Celluloid.desktop" "mpc-qt.desktop" ];
+      "video/vnd.avi" = [ "io.github.celluloid_player.Celluloid.desktop" "mpc-qt.desktop" ];
       "text/javascript" = [ "org.gnome.gedit.desktop" ];
       "text/plain" = [ "org.gnome.gedit.desktop" ];
       "image/png" = [ "swappy.desktop" "org.gnome.eog.desktop" "org.gnome.Loupe.desktop" ];
       "image/webp" = [ "org.gnome.eog.desktop" ];
       "text/x-csrc" = [ "org.gnome.gedit.desktop" ];
-      "video/webm" = [ "mpc-qt.desktop" ];
+      "video/webm" = [ "io.github.celluloid_player.Celluloid.desktop" "mpc-qt.desktop" ];
       "application/pdf" = [ "firefox.desktop" "masterpdfeditor4.desktop" ];
       "application/x-zerosize" = [ "org.gnome.gedit.desktop" "libreoffice-writer.desktop" ];
       "application/x-shellscript" = [ "org.gnome.gedit.desktop" ];
       "audio/mpeg" = [ "mpc-qt.desktop" ];
       "text/x-log" = [ "libreoffice-writer.desktop" ];
       "application/json" = [ "org.gnome.gedit.desktop" ];
-      "video/x-matroska" = [ "mpc-qt.desktop" ];
+      "video/x-matroska" = [ "io.github.celluloid_player.Celluloid.desktop" "mpc-qt.desktop" ];
       "application/octet-stream" = [ "org.gnome.gedit.desktop" ];
       "text/x-qml" = [ "org.gnome.gedit.desktop" ];
       "image/svg+xml" = [ "org.gnome.eog.desktop" ];

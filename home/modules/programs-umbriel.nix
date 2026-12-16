@@ -277,7 +277,7 @@ in
       };
 
       keybinds = {
-        "Mod+Return" = "spawn foot";
+        "Mod+Return" = "spawn ghostty";
         "Mod+Q" = "window-close";
         "Mod+Escape" = "session-quit";
         "Mod+H" = "window-focus-left";

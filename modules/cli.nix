@@ -29,6 +29,7 @@ in
     procps
     btrfs-progs
     ffmpeg-full
+    ghostty
     
     # Modern CLI tools
     fd
