@@ -49,7 +49,11 @@
     url = "github:Mathew-D/pcloud-rust";
     inputs.nixpkgs.follows = "nixpkgs";
   };
-
+   fleetglass = {
+    url = "github:Mathew-D/fleetglass";
+    inputs.nixpkgs.follows = "nixpkgs";
+  };
+  
   umbriel = {
     url = "github:noctalia-dev/umbriel/cachix";
   };
