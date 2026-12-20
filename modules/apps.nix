@@ -19,7 +19,7 @@
   pkgs.celluloid
   pkgs.loupe
   #pkgs.eog #replaced with loupe
-
+  pkgs.mangohud
   pkgs.nwg-look
   pkgs.foot
   pkgs.mpv
@@ -83,7 +83,6 @@
   inputs.devin.packages.x86_64-linux.default
   inputs.bambustudio.packages.x86_64-linux.default
   inputs.euro-office.packages.${pkgs.stdenv.hostPlatform.system}.default
-
 
   pkgs.teamspeak3
 

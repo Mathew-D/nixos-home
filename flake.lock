@@ -432,26 +432,6 @@
         "type": "github"
       }
     },
-    "picket": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1797698751,
-        "narHash": "sha256-IkVJYvHFcr6zAnbbsq8JLGaj9tMSiN7kj6mY6WKoNFU=",
-        "owner": "Mathew-D",
-        "repo": "picket-nix",
-        "rev": "65ee31e3cc997cc3e65f2a3ad8ab7323d0b2ef71",
-        "type": "github"
-      },
-      "original": {
-        "owner": "Mathew-D",
-        "repo": "picket-nix",
-        "type": "github"
-      }
-    },
     "rift": {
       "inputs": {
         "nixpkgs": [
@@ -488,7 +468,6 @@
         "noctalia-greeter": "noctalia-greeter",
         "pcloud": "pcloud",
         "pcloud-rust": "pcloud-rust",
-        "picket": "picket",
         "rift": "rift",
         "rust-overlay": "rust-overlay",
         "ts3-noweb": "ts3-noweb",

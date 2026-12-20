@@ -74,6 +74,7 @@ min_workspaces = 1;
           scale = 1.0;
           position = [ 1680 1050 ];
          workspaces = "dynamic";
+          vrr = "always";
 min_workspaces = 1;
         };
         "HDMI-A-1" = {
