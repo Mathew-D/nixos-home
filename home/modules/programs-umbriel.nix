@@ -286,6 +286,8 @@ in
       };
 
       keybinds = {
+        "Alt+Tab" = "spawn noctalia msg window-switcher hold";
+        "Alt+Shift+Tab" = "spawn noctalia msg window-switcher hold reverse";
         "Mod+Return" = "spawn foot";
         "Mod+Q" = "window-close";
         "Mod+Escape" = "session-quit";
