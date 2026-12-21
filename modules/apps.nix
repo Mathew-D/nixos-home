@@ -23,7 +23,11 @@
   pkgs.nwg-look
   pkgs.foot
   pkgs.mpv
-  pkgs.mumble
+  (pkgs.writeShellScriptBin "mumble" ''
+    export QT_QPA_PLATFORM=xcb
+    export DISABLE_RTKIT=1
+    exec ${pkgs.mumble}/bin/mumble "$@"
+  '')
   (pkgs.networkmanagerapplet.overrideAttrs (old: {
     postFixup = (old.postFixup or "") + ''
       rm -f "$out/etc/xdg/autostart/nm-applet.desktop"
