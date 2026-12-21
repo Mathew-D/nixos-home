@@ -12,4 +12,8 @@
   home.packages = with pkgs; [
     fastfetch
   ];
+
+  home.sessionVariables = {
+    DISABLE_RTKIT = "1";
+  };
 }
