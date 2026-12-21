@@ -160,11 +160,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797818589,
-        "narHash": "sha256-LxYN0HidjxUV4lOjmvelguqKSth2Rw3DzqI5e9Irxy4=",
+        "lastModified": 1797880442,
+        "narHash": "sha256-e8KO5EO/YUGiexl+pCNUY7BQHb7lEpivGY+3307afSE=",
         "owner": "Mathew-D",
         "repo": "fleetglass",
-        "rev": "7c2e61d5b5a19096bc10e65eca5793f923acbe07",
+        "rev": "1d225632b675cb4c356f1aa726e758dca73a8a33",
         "type": "github"
       },
       "original": {
