@@ -23,10 +23,12 @@
   pkgs.nwg-look
   pkgs.foot
   pkgs.mpv
-  (pkgs.writeShellScriptBin "mumble" ''
-    export QT_QPA_PLATFORM=xcb
-    export DISABLE_RTKIT=1
-    exec ${pkgs.mumble}/bin/mumble "$@"
+  (pkgs.runCommand "mumble" { nativeBuildInputs = [ pkgs.makeWrapper ]; } ''
+    mkdir -p $out
+    cp -r ${pkgs.mumble}/. $out/
+    wrapProgram $out/bin/mumble \
+      --set QT_QPA_PLATFORM xcb \
+      --set DISABLE_RTKIT 1
   '')
   (pkgs.networkmanagerapplet.overrideAttrs (old: {
     postFixup = (old.postFixup or "") + ''
