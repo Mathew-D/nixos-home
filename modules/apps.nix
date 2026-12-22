@@ -41,6 +41,7 @@
   pkgs.libreoffice
   pkgs.scenebuilder
   pkgs.lutris
+  pkgs.amdgpu_top
   #pkgs.pcloud
   pkgs.gedit
   pkgs.gnome-disk-utility
