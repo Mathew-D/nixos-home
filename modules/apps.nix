@@ -26,6 +26,7 @@
   (pkgs.runCommand "mumble" { nativeBuildInputs = [ pkgs.makeWrapper ]; } ''
     mkdir -p $out
     cp -r ${pkgs.mumble}/. $out/
+    chmod -R u+w $out
     wrapProgram $out/bin/mumble \
       --set QT_QPA_PLATFORM xcb \
       --set DISABLE_RTKIT 1
