@@ -211,6 +211,13 @@ in
         ELECTRON_OZONE_PLATFORM_HINT = "wayland";
       };
 
+      screenshot = {
+        freeze_screen = true;
+        copy_to_clipboard = true;
+        save_to_file = true;
+        path = "~/Pictures/Screenshots/%Y-%m-%d_%H-%M-%S.png";
+      };
+
       colors = {
         background = "#16161DF0";
         text_primary = "#E0DEF4FF";
@@ -341,9 +348,9 @@ in
         "Mod+grave" = "spawn noctalia msg mic-mute";
         "Mod+Alt+P" = "spawn wl-mirror --fullscreen-output DP-1 eDP-1";
 
-        Print = "spawn noctalia msg screenshot-region";
-        "Ctrl+Print" = "spawn noctalia msg screenshot-fullscreen";
-        "Alt+Print" = "spawn noctalia msg screenshot-region";
+        Print = "screenshot-region";
+        "Ctrl+Print" = "screenshot-all";
+        "Alt+Print" = "screenshot-window";
         "XF86AudioRaiseVolume" = "spawn noctalia msg volume-up 1";
         "XF86AudioLowerVolume" = "spawn noctalia msg volume-down 1";
         "XF86AudioMute" = "spawn noctalia msg volume-mute";
