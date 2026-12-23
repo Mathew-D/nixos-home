@@ -88,6 +88,7 @@
   inputs.pcloud.packages.x86_64-linux.default
   inputs.pcloud-rust.packages.x86_64-linux.default
   inputs.fleetglass.packages.x86_64-linux.default
+  inputs.eve-gpu-tray.packages.x86_64-linux.default
   inputs.devin.packages.x86_64-linux.default
   inputs.bambustudio.packages.x86_64-linux.default
   inputs.euro-office.packages.${pkgs.stdenv.hostPlatform.system}.default

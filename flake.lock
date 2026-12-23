@@ -103,6 +103,26 @@
         "type": "github"
       }
     },
+    "eve-gpu-tray": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1798003654,
+        "narHash": "sha256-fNuJUQWQHlmrkl/LnV3kC/KMtP1noHhd55iYcgnpef0=",
+        "owner": "Mathew-D",
+        "repo": "eve-gpu-tray",
+        "rev": "b88445888cb1630e9b27caec17635a067d1302ed",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Mathew-D",
+        "repo": "eve-gpu-tray",
+        "type": "github"
+      }
+    },
     "flake-parts": {
       "inputs": {
         "nixpkgs-lib": "nixpkgs-lib"
@@ -459,6 +479,7 @@
         "chaotic": "chaotic",
         "devin": "devin",
         "euro-office": "euro-office",
+        "eve-gpu-tray": "eve-gpu-tray",
         "fleetglass": "fleetglass",
         "home-manager": "home-manager_2",
         "luciole": "luciole",
